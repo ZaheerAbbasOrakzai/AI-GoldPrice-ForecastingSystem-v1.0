@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <text x="400" y="40" fill="#FFFFFF" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    Gold Price Inference &amp; Scenario Pipeline Flow
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="50" y="90" width="200" height="70" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="150" y="120" fill="#FBBF24" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">1. User / API Payload</text>
+  <text x="150" y="142" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">SPX, USO, SLV, EUR/USD</text>
+
+  <!-- Step 2 -->
+  <rect x="300" y="90" width="200" height="70" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="400" y="120" fill="#38BDF8" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">2. Data Validation</text>
+  <text x="400" y="142" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">CustomData Schema Check</text>
+
+  <!-- Step 3 -->
+  <rect x="550" y="90" width="200" height="70" rx="10" fill="#1E293B" stroke="#34D399" stroke-width="1.5"/>
+  <text x="650" y="120" fill="#34D399" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">3. Ensemble Model</text>
+  <text x="650" y="142" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">Trained Model Inference</text>
+
+  <!-- Step 4 -->
+  <rect x="50" y="220" width="200" height="70" rx="10" fill="#1E293B" stroke="#C084FC" stroke-width="1.5"/>
+  <text x="150" y="250" fill="#C084FC" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">4. Scenario Simulator</text>
+  <text x="150" y="272" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">5 Macroeconomic Shocks</text>
+
+  <!-- Step 5 -->
+  <rect x="300" y="220" width="200" height="70" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="400" y="250" fill="#FBBF24" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">5. Plotly Trajectory</text>
+  <text x="400" y="272" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">Historical Multi-Asset Chart</text>
+
+  <!-- Step 6 -->
+  <rect x="550" y="220" width="200" height="70" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.5"/>
+  <text x="650" y="250" fill="#10B981" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">6. JSON / HTML Response</text>
+  <text x="650" y="272" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">Target GLD Valuation</text>
+
+  <!-- Footer -->
+  <text x="400" y="380" fill="#64748B" font-family="sans-serif" font-size="12" text-anchor="middle">
+    AI-GoldPrice • Developer: Zaheer Abbas Orakzai • https://github.com/ZaheerAbbasOrakzai
+  </text>
+</svg>

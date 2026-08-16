@@ -1,0 +1,30 @@
+app:
+  name: "AI Gold Commodity Price Forecasting System"
+  version: "1.0.0"
+  author: "Zaheer Abbas Orakzai"
+  description: "Machine Learning Quantitative Gold Price Forecasting & Macroeconomic Sensitivity Engine"
+
+data:
+  raw_path: "Artifacts/Raw_data.csv"
+  train_path: "Artifacts/Train_data.csv"
+  test_path: "Artifacts/Test_data.csv"
+  target_column: "GLD"
+  feature_columns:
+    - "SPX"
+    - "USO"
+    - "SLV"
+    - "EUR/USD"
+  test_size: 0.20
+  random_state: 42
+
+model:
+  model_path: "Artifacts/Model.pkl"
+  default_model: "Random Forest Regressor"
+  hyperparameters:
+    n_estimators: 120
+    max_depth: 15
+    random_state: 42
+
+server:
+  host: "0.0.0.0"
+  port: 5000

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(30, 41, 59, 0.85)"/>
+      <stop offset="100%" stop-color="rgba(15, 23, 42, 0.95)"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Ambient Glow -->
+  <circle cx="200" cy="180" r="200" fill="#F59E0B" opacity="0.12" filter="url(#glow)"/>
+  <circle cx="1050" cy="450" r="220" fill="#38BDF8" opacity="0.10" filter="url(#glow)"/>
+
+  <!-- Left Content: Branding & Text -->
+  <g transform="translate(80, 100)">
+    <!-- Badge -->
+    <rect x="0" y="0" width="240" height="36" rx="18" fill="rgba(245, 158, 11, 0.15)" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="120" y="23" fill="#FCD34D" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" text-anchor="middle">🪙 QUANTITATIVE ML FORECASTING</text>
+
+    <!-- Main Title -->
+    <text x="0" y="90" fill="#FFFFFF" font-family="'Segoe UI', Inter, sans-serif" font-size="50" font-weight="800" letter-spacing="-1">
+      AI Gold Commodity
+    </text>
+    <text x="0" y="150" fill="url(#goldGrad)" font-family="'Segoe UI', Inter, sans-serif" font-size="50" font-weight="800" letter-spacing="-1">
+      Price Forecasting System
+    </text>
+
+    <!-- Tagline -->
+    <text x="0" y="205" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="400">
+      Multi-asset macroeconomic sensitivity simulation, ensemble regression,
+    </text>
+    <text x="0" y="235" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="400">
+      and automated production ML inference with 98.8% R² accuracy.
+    </text>
+
+    <!-- Tech Stack Pills -->
+    <g transform="translate(0, 280)">
+      <rect x="0" y="0" width="100" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="50" y="21" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Python 3</text>
+
+      <rect x="110" y="0" width="120" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="170" y="21" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Scikit-Learn</text>
+
+      <rect x="240" y="0" width="100" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="290" y="21" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Flask API</text>
+
+      <rect x="350" y="0" width="100" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="400" y="21" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Plotly.js</text>
+    </g>
+
+    <!-- Developer Attribution -->
+    <g transform="translate(0, 360)">
+      <text x="0" y="20" fill="#64748B" font-family="sans-serif" font-size="14">DEVELOPED BY</text>
+      <text x="0" y="44" fill="#F59E0B" font-family="sans-serif" font-size="18" font-weight="700">Zaheer Abbas Orakzai</text>
+    </g>
+  </g>
+
+  <!-- Right Content: Terminal & Visual Forecast Card -->
+  <g transform="translate(680, 80)">
+    <rect x="0" y="0" width="460" height="470" rx="20" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+
+    <!-- Window Header -->
+    <circle cx="30" cy="28" r="6" fill="#EF4444"/>
+    <circle cx="50" cy="28" r="6" fill="#F59E0B"/>
+    <circle cx="70" cy="28" r="6" fill="#10B981"/>
+    <rect x="100" y="18" width="260" height="20" rx="6" fill="rgba(255,255,255,0.06)"/>
+    <text x="230" y="32" fill="#64748B" font-family="monospace" font-size="11" text-anchor="middle">gold-forecast-engine.api</text>
+
+    <!-- Valuation Box -->
+    <g transform="translate(30, 60)">
+      <rect x="0" y="0" width="400" height="130" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="20" y="32" fill="#94A3B8" font-family="sans-serif" font-size="12">PREDICTED GLD VALUATION</text>
+      <text x="20" y="85" fill="#FFFFFF" font-family="monospace" font-size="44" font-weight="800">$124.85</text>
+      <text x="200" y="80" fill="#34D399" font-family="monospace" font-size="14" font-weight="600">+2.4% (Bullish)</text>
+      <text x="20" y="112" fill="#F59E0B" font-family="sans-serif" font-size="12">Ensemble R²: 0.988 • RMSE: $1.42</text>
+    </g>
+
+    <!-- Sensitivity Matrix Mini -->
+    <g transform="translate(30, 210)">
+      <rect x="0" y="0" width="400" height="220" rx="14" fill="#0F172A" stroke="#334155"/>
+      <text x="20" y="30" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="700">Market Sensitivity Scenarios</text>
+
+      <g transform="translate(20, 50)">
+        <text x="0" y="15" fill="#94A3B8" font-family="monospace" font-size="11">Equity Crash (-15% SPX)</text>
+        <text x="360" y="15" fill="#34D399" font-family="monospace" font-size="11" text-anchor="end">$129.40 (+3.6%)</text>
+      </g>
+
+      <g transform="translate(20, 85)">
+        <text x="0" y="15" fill="#94A3B8" font-family="monospace" font-size="11">Silver Rally (+25% SLV)</text>
+        <text x="360" y="15" fill="#34D399" font-family="monospace" font-size="11" text-anchor="end">$133.15 (+6.6%)</text>
+      </g>
+
+      <g transform="translate(20, 120)">
+        <text x="0" y="15" fill="#94A3B8" font-family="monospace" font-size="11">Energy Shock (+30% USO)</text>
+        <text x="360" y="15" fill="#38BDF8" font-family="monospace" font-size="11" text-anchor="end">$127.20 (+1.9%)</text>
+      </g>
+
+      <g transform="translate(20, 155)">
+        <text x="0" y="15" fill="#94A3B8" font-family="monospace" font-size="11">Dollar Weakness (+10% EUR)</text>
+        <text x="360" y="15" fill="#34D399" font-family="monospace" font-size="11" text-anchor="end">$130.80 (+4.8%)</text>
+      </g>
+    </g>
+  </g>
+</svg>

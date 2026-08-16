@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="800" fill="url(#mbg)"/>
+
+  <!-- Phone Shell -->
+  <rect x="25" y="25" width="350" height="750" rx="36" fill="#0F172A" stroke="#334155" stroke-width="4"/>
+  <rect x="150" y="38" width="100" height="14" rx="7" fill="#1E293B"/>
+
+  <!-- Header -->
+  <g transform="translate(45, 75)">
+    <text x="0" y="20" fill="#F59E0B" font-family="sans-serif" font-size="12" font-weight="700">🪙 AI-GOLD FORECAST</text>
+    <text x="0" y="44" fill="#FFFFFF" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="800">Commodity Valuation</text>
+  </g>
+
+  <!-- Main Card -->
+  <g transform="translate(45, 140)">
+    <rect x="0" y="0" width="310" height="150" rx="16" fill="rgba(30, 41, 59, 0.9)" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="20" y="30" fill="#94A3B8" font-family="sans-serif" font-size="11">TARGET VALUATION (GLD)</text>
+    <text x="20" y="85" fill="#FFFFFF" font-family="monospace" font-size="38" font-weight="800">$84.86</text>
+    <rect x="175" y="58" width="115" height="24" rx="12" fill="rgba(16,185,129,0.2)" stroke="#10B981"/>
+    <text x="232" y="74" fill="#34D399" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle">R²: 0.988 ✓</text>
+    <text x="20" y="125" fill="#FBBF24" font-family="sans-serif" font-size="11">Ensemble Random Forest</text>
+  </g>
+
+  <!-- Macro Inputs Card -->
+  <g transform="translate(45, 310)">
+    <rect x="0" y="0" width="310" height="230" rx="16" fill="rgba(30, 41, 59, 0.9)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="20" y="30" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="700">Active Market Drivers</text>
+
+    <text x="20" y="65" fill="#94A3B8" font-family="sans-serif" font-size="12">S&amp;P 500 (SPX):</text>
+    <text x="280" y="65" fill="#FFFFFF" font-family="monospace" font-size="12" text-anchor="end">1447.16</text>
+
+    <text x="20" y="95" fill="#94A3B8" font-family="sans-serif" font-size="12">Crude Oil (USO):</text>
+    <text x="280" y="95" fill="#FFFFFF" font-family="monospace" font-size="12" text-anchor="end">78.47</text>
+
+    <text x="20" y="125" fill="#94A3B8" font-family="sans-serif" font-size="12">Silver (SLV):</text>
+    <text x="280" y="125" fill="#FFFFFF" font-family="monospace" font-size="12" text-anchor="end">15.18</text>
+
+    <text x="20" y="155" fill="#94A3B8" font-family="sans-serif" font-size="12">EUR / USD:</text>
+    <text x="280" y="155" fill="#FFFFFF" font-family="monospace" font-size="12" text-anchor="end">1.4716</text>
+
+    <rect x="20" y="180" width="270" height="36" rx="8" fill="#F59E0B"/>
+    <text x="155" y="203" fill="#0F172A" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Simulate Scenario Shocks</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(45, 660)">
+    <text x="155" y="20" fill="#64748B" font-family="sans-serif" font-size="11" text-anchor="middle">Developed by Zaheer Abbas Orakzai</text>
+    <text x="155" y="40" fill="#F59E0B" font-family="sans-serif" font-size="11" text-anchor="middle">zaheerabbasorakzai.gt.tc</text>
+  </g>
+</svg>
